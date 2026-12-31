@@ -1,107 +1,86 @@
 # Hi, I'm Vikas 👋
 
-### Full-Stack Developer | JavaScript · React · Node.js · PostgreSQL
+### Full-Stack JavaScript Developer | React | Node.js | PostgreSQL
 
-I enjoy building practical software applications, designing backend systems and solving real-world business problems.
+I enjoy building practical web applications, solving programming problems and understanding how software works under the hood.
 
-### 👨‍💻 About Me
+My focus is on developing full-stack applications with clean UI, reliable backend APIs and well-structured relational databases.
 
-- Previously worked as a **Java Web Developer**, contributing to an institutional management application.
-- Independently developed **Vet App**, a full-stack veterinary data management application.
-- Interested in building scalable web applications, AI-powered tools and business automation solutions.
-- Currently revising and strengthening my full-stack development skills.
-
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 **Frontend**
-- JavaScript
+- JavaScript (ES6+)
 - React.js
-- HTML5, CSS3
+- HTML5
+- CSS3
 - Material UI
 
 **Backend**
 - Node.js
 - Express.js
-- REST API Development
-- Authentication and Authorization
+- REST APIs
 
-**Databases**
+**Database**
 - PostgreSQL
 - SQL
-- Database Design
-- Joins and Relationships
-
-**Libraries and Packages**
-- Axios
-- PDFKit
-- Multer
 
 **Tools**
-- Git and GitHub
+- Git & GitHub
 - VS Code
 - Postman
-- npm
+- DBeaver
 
-### 🚀 Featured Projects
+**Previous experience**
+- Core Java
+- JSP
+- Hibernate
 
-**1. Vet App — Veterinary Data Management System**
+## 🚀 Featured Projects
 
-A full-stack application designed to manage veterinary data and workflows.
+### 1. Veterinary Data Management System – VetApp
 
-- Owner and animal management
-- Case and claim management
-- REST API integration
-- PostgreSQL database
-- Authentication and session management
-- File uploads and PDF report generation
+A full-stack application designed to manage veterinary records through an Owner → Animal → Case → Claim → Approval workflow.
 
-**Tech stack:** React, Vite, Material UI, Node.js, Express.js and PostgreSQL.
+**Technologies:** React, Node.js, Express, PostgreSQL.
 
-**2. React To-Do List**
+[View Repository](YOUR_VETAPP_REPOSITORY_URL)
 
-A simple task management application built with React.
+### 2. React ToDo Application
 
-**Features**
-- Add and delete tasks.
-- Mark tasks as completed or pending.
-- Filter tasks by completion status.
-- Display temporary success messages.
-- Dynamic UI updates using React state.
+A task management application featuring task creation, completion, deletion and status-based filtering.
 
-**Technologies:** React, JavaScript, CSS.
+**Technologies:** React, Vite, JavaScript, CSS.
 
-**3. Teju the Batman — Browser-Based Car Chase Game**
+[View Repository](https://github.com/savilabs88/react-todo-app)
 
-An interactive 2D car chase game built using HTML5 Canvas and JavaScript, where Batman chases and catches fleeing thieves within a 60-second time limit.
+### 3. Teju the Batman – Thief Chase Game
 
-**Features**
-- Real-time car movement and directional controls.
-- Nitro boost for increased speed.
-- 60-second countdown timer.
-- Thief-catching counter and sound effects.
-- Best score tracking using Local Storage.
-- Game-over screen with restart functionality.
-- Dynamic day-and-night visual effects.
-- On-screen touch controls for mobile gameplay.
+A browser-based arcade game featuring vehicle movement, thief chasing, collision detection, a countdown timer, sound effects and high-score tracking.
 
-**Technologies:** HTML5 Canvas, CSS3, JavaScript, Web Audio API, Local Storage.
+**Technologies:** HTML, CSS, JavaScript, Canvas API.
 
-### 🎯 Currently Exploring
+[View Repository](https://github.com/savilabs88/thief-chase-game)
 
-- Advanced JavaScript and React
+[Play the Game](https://savilabs88.github.io/thief-chase-game/)
+
+## 📚 Currently Learning
+
+- Advanced React concepts
+- JavaScript problem-solving
 - TypeScript
-- AI-powered application development
-- API integration and automation
-- Application deployment and DevOps
+- Backend architecture
+- Docker and deployment
+- Software engineering best practices
 
-### 🤝 Open to Opportunities
+## 🎯 My Approach
 
-Interested in:
-- Freelance full-stack development projects
-- React and Node.js development opportunities
-- AI integration and workflow automation projects
+I believe in learning by building, understanding the reasoning behind the code and continuously improving through practical projects.
 
-### 📫 Connect With Me
+## 📫 Connect With Me
 
-- GitHub: [@savilabs88](https://github.com/savilabs88)
-- Email: [vikas9538560@gmail.com](mailto:vikas9538560@gmail.com)
+- GitHub: https://github.com/savilabs88
+- Email: vikas9538560@gmail.com
+
+---
+
+*Building, learning and improving one project at a time.*
