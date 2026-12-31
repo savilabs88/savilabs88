@@ -43,7 +43,7 @@ A full-stack application designed to manage veterinary records through an Owner 
 
 **Technologies:** React, Node.js, Express, PostgreSQL.
 
-[View Repository](YOUR_VETAPP_REPOSITORY_URL)
+[View Repository](https://github.com/savilabs88/vet-app.git)
 
 ### 2. React ToDo Application
 
@@ -51,7 +51,7 @@ A task management application featuring task creation, completion, deletion and 
 
 **Technologies:** React, Vite, JavaScript, CSS.
 
-[View Repository](https://github.com/savilabs88/react-todo-app)
+[View Repository](https://github.com/savilabs88/react-todo-app.git)
 
 ### 3. Teju the Batman – Thief Chase Game
 
@@ -59,7 +59,7 @@ A browser-based arcade game featuring vehicle movement, thief chasing, collision
 
 **Technologies:** HTML, CSS, JavaScript, Canvas API.
 
-[View Repository](https://github.com/savilabs88/thief-chase-game)
+[View Repository](https://github.com/savilabs88/Thief-chase-game.git)
 
 [Play the Game](https://savilabs88.github.io/thief-chase-game/)
 
